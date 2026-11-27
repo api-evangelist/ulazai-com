@@ -1,4 +1,4 @@
-# ulazai-com
+# UlazAI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ulazai-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ulazai.com/
+UlazAI offers AI-powered tools for generating images, videos, and music. The platform provides a unified credit wallet that users can spend across its Image Studio, Video Studio, Music Studio, and API. It targets creators, marketers, and sellers who need content such as product photos, ads, and audio tracks.
+
+**Areas:** AI image generation · AI video generation · AI music generation · Creative studio · API · Credits wallet · Creators · Marketers
+
+## UlazAI on APIs.io
+
+Everything profiled for UlazAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ulazai-com/](https://apis.io/providers/ulazai-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [UlazAI API](https://apis.io/apis/ulazai-com/ulazai-api/) — API reference for UlazAI as documented in the public developer docs.
+- [UlazAI API](https://apis.io/apis/ulazai-com/ulazai-com-api/) — UlazAI API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-27); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1MusicStudioResponse](https://apis.io/schemas/ulazai-com/ulazai-com-get-api-v1-music-studio-response/)
+- [PostApiV1GenerateRequest](https://apis.io/schemas/ulazai-com/ulazai-com-post-api-v1-generate-request/)
+- [PostApiV1GenerateResponse](https://apis.io/schemas/ulazai-com/ulazai-com-post-api-v1-generate-response/)
+- [PostApiV1VideoStudioGenerateRequest](https://apis.io/schemas/ulazai-com/ulazai-com-post-api-v1-video-studio-generate-request/)
+- [PostApiV1VideoStudioGenerateResponse](https://apis.io/schemas/ulazai-com/ulazai-com-post-api-v1-video-studio-generate-response/)
+- [PostJobsWithRequest](https://apis.io/schemas/ulazai-com/ulazai-com-post-jobs-with-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ulazai Com Context](https://apis.io/jsonld/ulazai-com/ulazai-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [UlazAI API Rules](https://apis.io/rules/ulazai-com/ulazai-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [UlazAI Authentication](https://apis.io/security/ulazai-com/ulazai-com-authentication/)
+- [UlazAI Domain Security](https://apis.io/security/ulazai-com/ulazai-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [UlazAI Plans Pricing](https://apis.io/plans/ulazai-com/ulazai-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ulazai.com/)
+- [Documentation](https://ulazai.com/docs/)
+- [Getting started](https://ulazai.com/docs/agent-quickstart)
+- [API reference](https://ulazai.com/docs/api-reference/)
+- [Changelog](https://ulazai.com/changelog/)
+- [Terms of service](https://ulazai.com/terms/)
+- [Privacy policy](https://ulazai.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 50.4** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 59.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 50.6 |
+
+**Agent readiness 22.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.0** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ulazai-com/](https://apis.io/providers/ulazai-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for UlazAI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ulazai-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
